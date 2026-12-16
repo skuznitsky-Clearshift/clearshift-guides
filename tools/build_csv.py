@@ -80,11 +80,13 @@ STEPS_HE = [
     ['לפני שמעלים — מבט אחרון על הסכומים והמוטבים בקובץ', 'לוחצים <b>העלאה</b>', 'מחכים להודעה <b>הקובץ הועלה בהצלחה</b> — ההזמנות נוצרות, הזמנה לכל מטבע'],
     'לפני שמעלים, מבט אחרון על הסכומים והמוטבים בקובץ. לוחצים העלאה, ומחכים להודעה הקובץ הועלה בהצלחה. ההזמנות נוצרות, הזמנה לכל מטבע.',
     'הופיעה שגיאה? הקובץ לא נקלט ולא נוצרה שום הזמנה — מתקנים ומעלים שוב.'),
+ dict(copy=10, over={'kick': K2}),
+ dict(copy=12, over={'kick': K2}),
  st('x_notepad', K3, 'שגיאות נפוצות',
     ['הקובץ נשמר כאקסל רגיל ולא כ־' + LTR('CSV'), 'רווח או פסיק מיותר בתא — רואים אותו כשפותחים את הקובץ ב־' + LTR('Notepad') + ': לחיצה ימנית על הקובץ ← פתח באמצעות', 'תא הסכום בפורמט כללי — משנים ל<b>מספר</b>', 'ערכים שונים ב־A, B או H בין השורות', 'לא הסתדר? הנציג שלכם בקלירשיפט יעזור'],
     'ואם משהו לא עובד, אלה השגיאות הנפוצות. הקובץ נשמר כאקסל רגיל ולא כ CSV. רווח או פסיק מיותר בתא, ואותם רואים כשפותחים את הקובץ בנוטפד, בלחיצה ימנית על הקובץ, ופתח באמצעות. תא הסכום בפורמט כללי, ומשנים אותו למספר. או ערכים שונים בעמודות A, B או H בין השורות. לא הסתדר? הנציג שלכם בקלירשיפט יעזור.'),
- dict(hero=end(['ממלאים שורה לכל תשלום: מזהה מוטב וסכום — והערה באנגלית, אם רוצים', 'A, B ו־H זהים בכל השורות — ושומרים כ־' + LTR('CSV'), LTR('New Order') + ' ← ' + LTR('CSV Payment Upload') + ' ← בחירת קובץ ← העלאה', 'מטבע התשלום נקבע לפי חשבון הבנק של המוטב']),
-   say='לסיכום: ממלאים שורה לכל תשלום, עם מזהה המוטב והסכום, והערה באנגלית אם רוצים. עמודות A, B ו H זהות בכל השורות, ושומרים כ CSV. בפורטל: ניו אורדר, סי אס וי פיימנט אפלוד, בוחרים את הקובץ ולוחצים העלאה. ומטבע התשלום נקבע לפי חשבון הבנק של המוטב. יש שאלה? הנציג שלכם בקלירשיפט זמין לעזור.'),
+ dict(hero=end(['ממלאים שורה לכל תשלום: מזהה מוטב וסכום — והערה באנגלית, אם רוצים', 'A, B ו־H זהים בכל השורות — ושומרים כ־' + LTR('CSV'), LTR('New Order') + ' ← ' + LTR('CSV Payment Upload') + ' ← בחירת קובץ ← העלאה ← אישור בווטסאפ', 'מטבע התשלום נקבע לפי חשבון הבנק של המוטב']),
+   say='לסיכום: ממלאים שורה לכל תשלום, עם מזהה המוטב והסכום, והערה באנגלית אם רוצים. עמודות A, B ו H זהות בכל השורות, ושומרים כ CSV. בפורטל: ניו אורדר, סי אס וי פיימנט אפלוד, בוחרים את הקובץ, לוחצים העלאה, ומאשרים את ההזמנה בווטסאפ, כמו כל הזמנה. ומטבע התשלום נקבע לפי חשבון הבנק של המוטב. יש שאלה? הנציג שלכם בקלירשיפט זמין לעזור.'),
 ]
 # ---------------- English ----------------
 E1, E2, E3 = 'Preparing the file', 'Uploading in the portal', 'If something goes wrong'
@@ -131,11 +133,13 @@ STEPS_EN = [
     ['Before uploading — take a last look at the amounts and beneficiaries in the file', 'Click <b>Upload</b> (' + HE('העלאה') + ')', 'Wait for the message that the file was uploaded successfully — the orders are created, one order per currency'],
     'Before uploading, take a last look at the amounts and beneficiaries in the file. Click Upload, and wait for the message that the file was uploaded successfully. The orders are created, one order per currency.',
     'Got an error? The file was not accepted and no order was created — fix it and upload again.'),
+ dict(copy=10, over={'kick': E2}),
+ dict(copy=12, over={'kick': E2}),
  st('e_notepad', E3, 'Common errors',
     ['The file was saved as a regular Excel file, not as CSV', 'An extra space or comma in a cell — you can see it when you open the file in Notepad: right-click the file › Open with', 'The amount cell is in General format — change it to <b>Number</b>', 'Different values in A, B or H between rows', 'Still stuck? Your Clearshift representative will help'],
     'If something goes wrong, these are the common errors. The file was saved as a regular Excel file and not as CSV. An extra space or comma in a cell, which you can see when you open the file in Notepad, by right-clicking the file and choosing Open with. The amount cell is in General format, so change it to Number. Or different values in columns A, B or H between rows. Still stuck? Your Clearshift representative will help.'),
- dict(hero=end(['Fill in one row per payment: beneficiary ID and amount — and a note in English, if you want one', 'A, B and H are the same in every row — and save as CSV', 'New Order › CSV Payment Upload › choose the file › Upload', 'The payment currency follows the beneficiary’s bank account'], en=True),
-   say='To sum up: fill in one row per payment, with the beneficiary ID and the amount, and a note in English if you want one. Columns A, B and H are the same in every row, and you save as CSV. In the portal: New Order, CSV Payment Upload, choose the file and click Upload. And the payment currency follows the beneficiary’s bank account. Any questions? Your Clearshift representative is happy to help.'),
+ dict(hero=end(['Fill in one row per payment: beneficiary ID and amount — and a note in English, if you want one', 'A, B and H are the same in every row — and save as CSV', 'New Order › CSV Payment Upload › choose the file › Upload › approve in WhatsApp', 'The payment currency follows the beneficiary’s bank account'], en=True),
+   say='To sum up: fill in one row per payment, with the beneficiary ID and the amount, and a note in English if you want one. Columns A, B and H are the same in every row, and you save as CSV. In the portal: New Order, CSV Payment Upload, choose the file, click Upload, and approve the order in WhatsApp, like any other order. And the payment currency follows the beneficiary’s bank account. Any questions? Your Clearshift representative is happy to help.'),
 ]
 RX = r'((?:const|let) STEPS=)(\[[\s\S]*?\])(;\n(?:const|let) HERO=)(\{[\s\S]*?\})(;\n)'
 WIPS = lambda t: f'<div id="wip" style="position:fixed;top:0;left:0;right:0;z-index:60;background:#FFE8B3;color:#6b4a00;font:600 12.5px/1.2 system-ui,Arial;text-align:center;padding:5px 8px">{t}</div><style>body{{padding-top:26px!important}}</style>'
@@ -144,14 +148,16 @@ def build(NAME, TITLE, STEPS, shellname, lang):
     shell = open(L + shellname, encoding='utf-8').read(); m = re.search(RX, shell)
     aj = L + NAME + '.a.json'; have = set(json.load(open(aj))) if os.path.exists(aj) else set()
     steps, H, rec = [], {}, []
-    pos = 0
+    pos = 0; SH = json.loads(m.group(2))
     for s in STEPS:
+        if 'copy' in s:
+            o = dict(SH[s['copy']]); o.update(s.get('over', {})); steps.append(o); continue
         i = s.get('ak', pos); pos += 0 if 'ak' in s else 1
         o = {'ak': f'{NAME}:{i}'}
         if 'hero' in s: o['kind'] = 'hero'; H[str(len(steps))] = s['hero']
         else: o.update(kind='step', img=img(s['img']), kick=s['kick'], title=s['title'], rows=s['rows'], tip=s['tip'])
         steps.append(o); rec.append([f'cs-{lang}-csv-upload-{i}', s['say']])
-    full = all(o['ak'] in have for o in steps)
+    full = all(o['ak'] in have for o in steps if o['ak'].startswith(NAME + ':'))
     t = shell[:m.start()] + m.group(1) + json.dumps(steps, ensure_ascii=False) + m.group(3) + json.dumps(H, ensure_ascii=False) + m.group(5) + shell[m.end():]
     if lang == 'he': t, n = re.subn(r'const F=\{[^}]*\};?', 'const F={"en": "csv-upload-en.html"};', t, count=1); assert n
     t = re.sub(r'<script src="pip\.js[^"]*"></script>', '', t)
